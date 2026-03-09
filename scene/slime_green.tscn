@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://ce2gatp7cag4h"]
+
+[ext_resource type="Script" uid="uid://b7d56lxhm7ylq" path="res://script/slime_purple.gd" id="1_o13dv"]
+[ext_resource type="Texture2D" uid="uid://dakcne1t03k0l" path="res://assets/sprites/slime_green.png" id="2_o13dv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xgr1x"]
+atlas = ExtResource("2_o13dv")
+region = Rect2(0, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rfm3i"]
+atlas = ExtResource("2_o13dv")
+region = Rect2(24, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tjcp0"]
+atlas = ExtResource("2_o13dv")
+region = Rect2(48, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5oy20"]
+atlas = ExtResource("2_o13dv")
+region = Rect2(72, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q7h4j"]
+atlas = ExtResource("2_o13dv")
+region = Rect2(0, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6w3qo"]
+atlas = ExtResource("2_o13dv")
+region = Rect2(24, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lwq84"]
+atlas = ExtResource("2_o13dv")
+region = Rect2(48, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pkkgh"]
+atlas = ExtResource("2_o13dv")
+region = Rect2(72, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cacad"]
+atlas = ExtResource("2_o13dv")
+region = Rect2(0, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xg8is"]
+atlas = ExtResource("2_o13dv")
+region = Rect2(24, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fu4cn"]
+atlas = ExtResource("2_o13dv")
+region = Rect2(72, 48, 24, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_m3q2w"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xgr1x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rfm3i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tjcp0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5oy20")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q7h4j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6w3qo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lwq84")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pkkgh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cacad")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xg8is")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fu4cn")
+}],
+"loop": true,
+"name": &"slimepurple",
+"speed": 11.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x30c4"]
+size = Vector2(14, 14)
+
+[node name="SlimeGreen" type="Area2D" unique_id=272479983]
+script = ExtResource("1_o13dv")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=828995422]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_m3q2w")
+animation = &"slimepurple"
+frame_progress = 0.5185726
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=700039756]
+position = Vector2(0, 5)
+shape = SubResource("RectangleShape2D_x30c4")
+debug_color = Color(1, 0.0015675223, 0.09766061, 0.41960785)

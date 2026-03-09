@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bmseesqva2hsg"]
+
+[ext_resource type="Script" uid="uid://ddioaogh2yf12" path="res://script/plant_obstacle.gd" id="1_ee1th"]
+[ext_resource type="Texture2D" uid="uid://c0w3to32r0g13" path="res://assets/sprites/world_tileset.png" id="2_vc70c"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wrk5g"]
+size = Vector2(14, 14)
+
+[node name="PlantObstacle" type="Area2D" unique_id=1337464865]
+script = ExtResource("1_ee1th")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=966659130]
+texture_filter = 1
+texture = ExtResource("2_vc70c")
+region_enabled = true
+region_rect = Rect2(16.10693, 48.41545, 15.804571, 16.394379)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=972147451]
+shape = SubResource("RectangleShape2D_wrk5g")
+debug_color = Color(1, 0, 0.09803922, 0.41960785)
